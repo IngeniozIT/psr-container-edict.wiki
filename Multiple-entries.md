@@ -1,5 +1,3 @@
-# Handling multiple entries
-
 In most projects, you will want to have a single entry point where you configure all the entries of your dependency injection container.
 
 There are two ways to add multiple entries to your Edict container at once :
