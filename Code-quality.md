@@ -1,5 +1,3 @@
-# Code quality
-
 The main focus of this project is code quality. Here is how it is enforced :
 
 ## Unit tests
