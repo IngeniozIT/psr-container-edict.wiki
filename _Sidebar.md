@@ -7,3 +7,4 @@
   * [PHP Annotations](PHP-annotations)
 * [Handling multiple entries](Multiple-entries)
 * [Customization](Customization)
+* [Code quality](Code-quality)
