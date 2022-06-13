@@ -4,7 +4,7 @@
   * Basic usage
 * [Advanced usage](Advanced-usage)
   * [PHP definitions](PHP-definitions)
-  * [PHP annotations](PHP-annotations)
+  * [PHP attributes](PHP-attributes)
 * [Handling multiple entries](Multiple-entries)
 * [Customization](Customization)
 * [Code quality](Code-quality)
