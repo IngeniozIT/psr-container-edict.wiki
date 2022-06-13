@@ -47,17 +47,6 @@ class Hello
 }
 ```
 
-### Without Edict
-
-In order to call `sayHello` without a dependency injection container, you would need to write the following code :
-```php
-$world = new World();
-$hello = new Hello($world);
-$hello->sayHello(); // "hello world"
-```
-
-### With Edict
-
 Setting up Edict is pretty simple :
 
 ```php
@@ -72,3 +61,5 @@ $hello->sayHello(); // "hello world"
 ```
 
 In most cases, Edict will figure out how to instantiate the object by itself.
+
+For all other cases, please refer to the [advanced usage](Advanced-usage) page of this wiki.
