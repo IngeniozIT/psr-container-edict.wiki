@@ -1,4 +1,4 @@
-* [Getting started](Getting-started)
+* [Getting started](Home)
   * Requirements
   * Installation
   * Basic usage
