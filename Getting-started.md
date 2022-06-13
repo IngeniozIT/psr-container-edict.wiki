@@ -6,11 +6,15 @@ Welcome! This guide will help you use Edict in your own projects.
 
 To run the latest version of Edict, you need to use **PHP 8.1** or higher.
 
+![PHP from Packagist](https://img.shields.io/packagist/php-v/ingenioz-it/edict.svg)
+
 ## Installation
 
 Install Edict with [composer](https://getcomposer.org/):
 
     composer require ingenioz-it/edict
+
+[![Packagist Version](https://img.shields.io/packagist/v/ingenioz-it/edict)](https://packagist.org/packages/ingenioz-it/edict)
 
 ## Basic usage (autowiring)
 
