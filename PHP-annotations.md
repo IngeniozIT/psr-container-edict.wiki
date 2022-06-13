@@ -16,8 +16,10 @@ class Database
 ```
 
 ```php
-$container->set('mainDbName', value('localhost'));
-$container->set('mainDbPassword', value('admin'));
+$container->setMany([
+    'mainDbName' => value('localhost'),
+    'mainDbPassword' => value('admin'),
+]);
 
 /* ... */
 
