@@ -18,10 +18,12 @@ $container->setMany([
 
 ## Using a configuration file
 
-You can use a configuration file to add multiple entries to a container :
+You can use a configuration file to add multiple entries to a container.
+
+Example configuration file :
 
 ```php
-<?php // filename.php
+<?php // config.php
 
 use function IngeniozIT\Edict\{
     value,
@@ -34,7 +36,8 @@ return [
     'entry3' => alias('someEntry'),
 ];
 ```
+Loading the entries into the container :
 
 ```php
-$container->setFromFile('filename.php');
+$container->setFromFile('config.php');
 ```
