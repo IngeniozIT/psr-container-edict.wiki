@@ -1,5 +1,3 @@
-# Getting started with Edict
-
 Welcome! This guide will help you use Edict in your own projects.
 
 ## Requirements
