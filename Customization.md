@@ -1,5 +1,3 @@
-# Customization
-
 ## Disabling autowiring
 
 Autowiring is enabled by default. You can disable it at any time by calling :
