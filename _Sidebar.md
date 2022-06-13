@@ -1,0 +1,9 @@
+* [Getting started](Getting-started)
+  * Requirements
+  * Installation
+  * Basic usage
+* [Advanced usage](Advanced-usage)
+  * [PHP definitions](PHP-definitions)
+  * [PHP Annotations](PHP-annotations)
+* [Handling multiple entries](Multiple-entries)
+* [Customization](Customization)
