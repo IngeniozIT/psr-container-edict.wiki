@@ -3,4 +3,4 @@ In some cases, the dependencies cannot be automatically resolved using autowirin
 To do so, 2 options are available :
 
 * [PHP definitions](PHP-definitions)
-* [PHP annotations](PHP-Annotations)
+* [PHP attributes](PHP-attributes)
