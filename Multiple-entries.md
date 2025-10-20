@@ -23,15 +23,10 @@ Example configuration file :
 ```php
 <?php // config.php
 
-use function IngeniozIT\Edict\{
-    value,
-    alias,
-};
-
 return [
-    'entry1' => value('foo'),
-    'entry2' => value('bar'),
-    'entry3' => alias('someEntry'),
+    'entry1' => Container::value('foo'),
+    'entry2' => Container::value('bar'),
+    'entry3' => Container::alias('someEntry'),
 ];
 ```
 Loading the entries into the container :
