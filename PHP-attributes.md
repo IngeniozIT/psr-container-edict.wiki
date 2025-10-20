@@ -2,7 +2,7 @@ You can tell Edict which entry to use when instantiating a class by using [PHP a
 
 
 ```php
-use IngeniozIT\Edict\Inject;
+use IngeniozIt\Edict\Inject;
 
 class Database
 {
