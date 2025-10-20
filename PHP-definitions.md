@@ -26,8 +26,8 @@ The `ContainerInterface` parameter allows you to use other entries inside an ent
 ```php
 $container->set('entryUsedInsideAnotherEntry', fn() => 42);
 $container->set('entryName', function (ContainerInterface $container) {
-        $value = $container->get('entryUsedInsideAnotherEntry'); // 42
-        return new MyClass($value);
+    $value = $container->get('entryUsedInsideAnotherEntry'); // 42
+    return new MyClass($value);
 });
 
 $container->get('entryName'); // instance of MyClass with 42 passed in its constructor
