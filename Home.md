@@ -50,7 +50,7 @@ class Hello
 Setting up Edict is pretty simple :
 
 ```php
-$container = new \IngeniozIT\Edict\Container();
+$container = new \IngeniozIt\Edict\Container();
 ```
 
 Now, you don't have to take care of `Hello`'s dependencies anymore because Edict will automatically inject them :
