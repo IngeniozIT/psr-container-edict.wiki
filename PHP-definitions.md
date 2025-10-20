@@ -5,7 +5,7 @@ You can declare new entries by using the `set` method :
 ```php
 use Psr\Container\ContainerInterface;
 
-$container = new IngeniozIT\Edict\Container();
+$container = new IngeniozIt\Edict\Container();
 $container->set('entryName', function (ContainerInterface $container) {
     return new MyClass();
 });
@@ -42,9 +42,7 @@ Edict comes with a few helpers that will reduce the amount of code needed to set
 Values are just that : simple values.
 
 ```php
-use function IngeniozIT\Edict\value;
-
-$container->set('database_user', value('admin'));
+$container->set('database_user', Container::value('admin'));
 
 $container->get('database_user'); // 'admin'
 ```
@@ -73,9 +71,7 @@ class SqlRepository implements RepositoryInterface
 }
 ```
 ```php
-use function IngeniozIT\Edict\alias;
-
-$container->set(RepositoryInterface::class, alias(SqlRepository::class));
+$container->set(RepositoryInterface::class, Container::alias(SqlRepository::class));
 
 $container->get(RepositoryInterface::class); // SqlRepository object
 ```
@@ -87,9 +83,7 @@ Lazy loading will only execute the code when the entry is called for the first t
 This example shows how you can use it to lazy load a database instance :
 
 ```php
-use function IngeniozIT\Edict\lazyload;
-
-$container->set('myDatabase', lazyload(fn() => new PDO(/* ... */)));
+$container->set('myDatabase', Container::lazyload(fn() => new PDO(/* ... */)));
 
 $container->get('myDatabase'); // Your PDO instance
 $container->get('myDatabase'); // The same PDO instance
@@ -100,9 +94,7 @@ $container->get('myDatabase'); // The same PDO instance
 Dynamic entries will execute the code each time the entry is called :
 
 ```php
-use function IngeniozIT\Edict\dynamic;
-
-$container->set('myDatabase', dynamic(fn() => new PDO(/* ... */)));
+$container->set('myDatabase', Container::dynamic(fn() => new PDO(/* ... */)));
 
 $container->get('myDatabase'); // A PDO instance
 $container->get('myDatabase'); // Another PDO instance
